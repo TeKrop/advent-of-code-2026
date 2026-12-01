@@ -5,8 +5,8 @@ from functools import cached_property
 from pathlib import Path
 from typing import Any, ClassVar, Self
 
-import httpx
 from rich import print
+lazy import httpx
 
 
 class DataType(str, Enum):
