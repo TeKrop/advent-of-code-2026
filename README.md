@@ -1,6 +1,6 @@
 # 🎅 Advent of Code 2026
 ![Made with Python](https://img.shields.io/badge/Python-v3.15-blue?logo=python&logoColor=white)
-[![AoC 2026](https://img.shields.io/badge/2026-%200-gray?logo=adventofcode&labelColor=8a2be2)](https://adventofcode.com/2026)
+[![AoC 2026](https://img.shields.io/badge/2026-%202-gray?logo=adventofcode&labelColor=8a2be2)](https://adventofcode.com/2026)
 [![License: MIT](https://img.shields.io/github/license/TeKrop/advent-of-code-2026)](https://github.com/TeKrop/advent-of-code-2026/blob/main/LICENSE)
 
 Advent of Code 2026 solutions in Python. It uses `uv` for dependencies management, `typer` for CLI commands, and `pyinstrument` for profiling. My goal is to write the most readable, understandable and maintainable solutions IMO, which are not necessarily the most performant ones.
@@ -66,7 +66,7 @@ The project requires Python 3.15. A `justfile` gives shortcuts to common tasks (
 
 | Day    | Part 1 | Part 2 | Time |
 |--------|--------|--------|------|
-| Day 1  |       |       |  |
+| Day 1 | ⭐ | ⭐ | 116.7 ms ± 5.1 |
 | Day 2  |       |       |  |
 | Day 3  |       |       |  |
 | Day 4  |       |       |  |
@@ -80,6 +80,7 @@ The project requires Python 3.15. A `justfile` gives shortcuts to common tasks (
 | Day 12 |        |        |  |
 
 <!-- bench-note -->
+Benchmarked on Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz, Python 3.15.1, `hyperfine --warmup 3` on `input.txt`. Times include interpreter startup.
 <!-- /bench-note -->
 
 *Legend: ⭐ = Star won (solution implemented)*
