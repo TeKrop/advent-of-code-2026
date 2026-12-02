@@ -67,7 +67,7 @@ The project requires Python 3.15. A `justfile` gives shortcuts to common tasks (
 | Day    | Part 1 | Part 2 | Time |
 |--------|--------|--------|------|
 | Day 1 | ⭐ | ⭐ | 68.1 ms ± 3.9 |
-| Day 2 | ⭐ | * | 69.8 ms ± 4.2 |
+| Day 2 | ⭐ | ⭐ | 69.8 ms ± 4.2 |
 | Day 3  |       |       |  |
 | Day 4  |       |       |  |
 | Day 5  |       |       |  |
